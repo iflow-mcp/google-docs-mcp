@@ -1,8 +1,11 @@
 {
-  "name": "mcp-googledocs-server",
+  "name": "@iflow-mcp/google-docs-mcp",
   "version": "1.0.0",
   "type": "module",
   "main": "index.js",
+  "bin": {
+    "google-docs-mcp": "./index.js"
+  },
   "scripts": {
     "test": "node --test tests/",
     "build": "tsc"
